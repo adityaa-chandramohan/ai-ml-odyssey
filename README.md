@@ -1,78 +1,47 @@
-# AI/ML Odyssey
+# AI Engineer Roadmap
 
-A documented journey from **QA Lead → AI/ML Engineer** — built in public, one module at a time.
+Working through [roadmap.sh/ai-engineer](https://roadmap.sh/ai-engineer) step by step.
 
-This repo is a mix of vibe-coded experiments and self-written code. Every session is logged, every concept is noted in plain language, and every mistake is kept (not deleted).
+> An AI Engineer uses pre-trained models and existing AI tools to build products — without training models from scratch.
 
----
+## Background
 
-## Goals
-
-- Build a solid foundation in classical ML and deep learning
-- Transition from QA/GenAI tooling into AI/ML engineering
-- Document the learning process honestly — what clicked, what didn't, and why
-
----
+QA Lead with 8+ years in software testing, triple cloud certified, working in GenAI tooling (LLM eval, multi-agent systems). Transitioning into AI Engineering by building on what I already know about LLMs from the outside — now going deep on the internals.
 
 ## Coding Labels
-
-All commits and notebooks are tagged:
 
 | Label | Meaning |
 |-------|---------|
 | `[self]` | Written independently |
-| `[vibe]` | AI-assisted / vibe coded |
-| `[hybrid]` | Started with vibe, then heavily modified |
+| `[vibe]` | AI-assisted |
+| `[hybrid]` | Started with vibe, heavily modified |
 
----
+## Progress
 
-## Progress Tracker
-
-| Phase | Module | Status |
-|-------|--------|--------|
-| 1 | Python for ML | 🔲 Not started |
-| 1 | NumPy & Pandas | 🔲 Not started |
-| 1 | Statistics & Math | 🔲 Not started |
-| 2 | Supervised Learning | 🔲 Not started |
-| 2 | Unsupervised Learning | 🔲 Not started |
-| 3 | Neural Networks & Deep Learning | 🔲 Not started |
-| 4 | NLP & LLMs | 🔲 Not started |
-| 5 | MLOps | 🔲 Not started |
-
----
+| Step | Topic | Status |
+|------|-------|--------|
+| 01 | Intro to LLMs + OpenAI API | 🟡 In Progress |
+| 02 | Prompt Engineering | ⬜ Not Started |
+| 03 | AI Safety & Ethics | ⬜ Not Started |
+| 04 | Open Source AI + Hugging Face | ⬜ Not Started |
+| 05 | Embeddings & Vector Databases | ⬜ Not Started |
+| 06 | AI Agents | ⬜ Not Started |
 
 ## Structure
 
 ```
-ai-ml-odyssey/
-├── JOURNAL.md              ← Weekly learning log
-├── roadmap/
-│   └── ml-roadmap.md       ← Full roadmap with checkboxes
-├── modules/
-│   ├── 01-python-for-ml/
-│   ├── 02-numpy-pandas/
-│   ├── 03-statistics-math/
-│   ├── 04-supervised-learning/
-│   ├── 05-unsupervised-learning/
-│   ├── 06-neural-networks/
-│   ├── 07-nlp-and-llms/
-│   └── 08-mlops/
-├── projects/               ← End-to-end mini-projects
-└── resources/
-    └── curated-links.md    ← Books, courses, papers
+01-intro-llm-apis/
+  notes.md          ← concept notes
+  exercises/        ← one .py file per exercise
 ```
 
-Each module contains:
-- `notes.md` — concept notes in plain language
-- `notebook.ipynb` — experiments and code
-- `vibe-log.md` — what was vibe-coded vs self-written
+## Setup
 
----
+```bash
+pip install openai tiktoken numpy python-dotenv
+```
 
-## Background
-
-I'm a QA Lead with 8+ years in software testing, triple cloud certified, and currently working in GenAI tooling (LLM eval, multi-agent systems). This repo is where I make the jump into AI/ML engineering — building the fundamentals I need to go from testing AI systems to building them.
-
----
-
-## Weekly Journal → [JOURNAL.md](./JOURNAL.md)
+Create a `.env` at the repo root:
+```
+OPENAI_API_KEY=sk-...
+```
