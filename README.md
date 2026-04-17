@@ -20,9 +20,9 @@ QA Lead with 8+ years in software testing, triple cloud certified, working in Ge
 
 | Step | Topic | Status |
 |------|-------|--------|
-| 01 | Intro to LLMs + OpenAI API | 🟡 In Progress |
+| 01 | Intro to LLMs + OpenAI API | ✅ Done |
 | 02 | Prompt Engineering | ⬜ Not Started |
-| 03 | AI Safety & Ethics | ⬜ Not Started |
+| 03 | AI Safety & Ethics | 🟡 In Progress |
 | 04 | Open Source AI + Hugging Face | ⬜ Not Started |
 | 05 | Embeddings & Vector Databases | ⬜ Not Started |
 | 06 | AI Agents | ⬜ Not Started |
