@@ -21,16 +21,16 @@ QA Lead with 8+ years in software testing, triple cloud certified, working in Ge
 | Step | Topic | Status |
 |------|-------|--------|
 | 01 | Intro to LLMs + OpenAI API | ✅ Done |
-| 02 | Prompt Engineering | ⬜ Not Started |
-| 03 | AI Safety & Ethics | 🟡 In Progress |
-| 04 | Open Source AI + Hugging Face | ⬜ Not Started |
-| 05 | Embeddings & Vector Databases | ⬜ Not Started |
-| 06 | AI Agents | ⬜ Not Started |
+| 02 | Prompt Engineering | ✅ Done |
+| 03 | AI Safety & Ethics | ✅ Done |
+| 04 | Open Source AI + Hugging Face | ✅ Done |
+| 05 | Embeddings & Vector Databases | ✅ Done |
+| 06 | AI Agents | ✅ Done |
 
 ## Structure
 
 ```
-01-intro-llm-apis/
+NN-topic/
   notes.md          ← concept notes
   exercises/        ← one .py file per exercise
 ```
@@ -39,6 +39,8 @@ QA Lead with 8+ years in software testing, triple cloud certified, working in Ge
 
 ```bash
 pip install openai tiktoken numpy python-dotenv
+pip install transformers torch huggingface_hub   # step 04
+pip install chromadb                              # step 05
 ```
 
 Create a `.env` at the repo root:
